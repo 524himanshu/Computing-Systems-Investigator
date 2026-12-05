@@ -1,0 +1,41 @@
+Workload,Mode,Workers,Run,Time_seconds
+CPU-bound,Sequential,1,1,0.8102289999987988
+CPU-bound,Sequential,1,2,0.7450731999997515
+CPU-bound,Sequential,1,3,0.756492900000012
+CPU-bound,Sequential,1,4,0.7448229000001447
+CPU-bound,Sequential,1,5,0.7827926999998454
+CPU-bound,2 Threads,2,1,0.7753128000003926
+CPU-bound,2 Threads,2,2,0.7470088000009127
+CPU-bound,2 Threads,2,3,0.747630099998787
+CPU-bound,2 Threads,2,4,0.7610210000002553
+CPU-bound,2 Threads,2,5,0.7577730999983032
+CPU-bound,4 Threads,4,1,0.7489498000013555
+CPU-bound,4 Threads,4,2,0.7877812000006088
+CPU-bound,4 Threads,4,3,0.8256617000006372
+CPU-bound,4 Threads,4,4,0.7410820000004605
+CPU-bound,4 Threads,4,5,0.7737780999996176
+CPU-bound,8 Threads,8,1,0.7554913999993005
+CPU-bound,8 Threads,8,2,0.7494059999989986
+CPU-bound,8 Threads,8,3,0.7507721000001766
+CPU-bound,8 Threads,8,4,0.7595781999989413
+CPU-bound,8 Threads,8,5,0.7750013999993826
+Simulated I/O-bound,Sequential,1,1,4.00276280000071
+Simulated I/O-bound,Sequential,1,2,4.002097900000081
+Simulated I/O-bound,Sequential,1,3,4.002130199998646
+Simulated I/O-bound,Sequential,1,4,4.00211599999966
+Simulated I/O-bound,Sequential,1,5,4.002463599999828
+Simulated I/O-bound,2 Threads,2,1,2.0019673999995575
+Simulated I/O-bound,2 Threads,2,2,2.001990400000068
+Simulated I/O-bound,2 Threads,2,3,2.001665599998887
+Simulated I/O-bound,2 Threads,2,4,2.0018154999997932
+Simulated I/O-bound,2 Threads,2,5,2.001829799999541
+Simulated I/O-bound,4 Threads,4,1,1.00192430000061
+Simulated I/O-bound,4 Threads,4,2,1.001474300001064
+Simulated I/O-bound,4 Threads,4,3,1.0015220999994199
+Simulated I/O-bound,4 Threads,4,4,1.001559800000905
+Simulated I/O-bound,4 Threads,4,5,1.00143769999886
+Simulated I/O-bound,8 Threads,8,1,0.5019326999990881
+Simulated I/O-bound,8 Threads,8,2,0.5018505999996705
+Simulated I/O-bound,8 Threads,8,3,0.5019716000006156
+Simulated I/O-bound,8 Threads,8,4,0.5016658999993524
+Simulated I/O-bound,8 Threads,8,5,0.5017523999995319
